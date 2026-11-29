@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T03:46:50.969Z",
+  "updatedAt": "2026-11-29T13:29:35.887Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "87186b4866f6810f6f",
+      "firstSeenAt": "2026-11-29T13:29:35.887Z",
+      "lastSeenAt": "2026-11-29T13:29:35.887Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "travail-manuel-recurrent",
+      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+      "url": "https://news.ycombinator.com/item?id=50587526",
+      "sourceName": "Hacker News",
+      "observedFact": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day Everyone here is focused on software development&#x2F;IT which is not surprising. But &quot;AI&quot; is not displacing only IT, it is displacing all service jobs. Only jobs that currently cannot be replaces are manual labor and some trades...and you only need relatively few plumbers, electricians and hairdressers, specially when most people do",
+      "evidenceType": "MANUAL_WORK",
+      "freshness": "Publié le 2026-11-21 ; collecté le 2026-11-29.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "6efd2dccaaba8dcb73",
       "firstSeenAt": "2026-11-29T03:46:50.969Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "f606a386bb79f38973",
-      "firstSeenAt": "2026-11-17T14:35:22.496Z",
-      "lastSeenAt": "2026-11-17T14:35:22.496Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "avis-et-alternatives-logicielles",
-      "title": "Microsoft blames monster email outage on software defect introduced in July fix",
-      "url": "https://news.ycombinator.com/item?id=50529616",
-      "sourceName": "Hacker News",
-      "observedFact": "Microsoft blames monster email outage on software defect introduced in July fix It&#x27;s not that great. The idea it&#x27;s amazing is a bit of a meme. There are many things about the Windows kernel that are much worse than Linux. Consider: exclusive file locking for almost everything. UNIX lets you delete or move an open file, the Windows kernel doesn&#x27;t and this creates enormous complexity at higher levels of ",
-      "evidenceType": "PAIN",
-      "freshness": "Publié le 2026-11-17 ; collecté le 2026-11-17.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-11-29T03:46:50.969Z",
-    "family": "changements-plateformes",
-    "region": "Monde",
-    "newSignals": 4,
+    "at": "2026-11-29T13:29:35.887Z",
+    "family": "travail-manuel-recurrent",
+    "region": "États-Unis / monde",
+    "newSignals": 1,
     "collectionError": null
   }
 }
