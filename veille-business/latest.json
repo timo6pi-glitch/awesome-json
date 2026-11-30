@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
@@ -68,10 +68,10 @@
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique travail-manuel-recurrent. 1 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique github-et-demandes-fonctionnelles. 9 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "travail-manuel-recurrent",
+      "github-et-demandes-fonctionnelles",
       "Sans ChatGPT"
     ]
   }
