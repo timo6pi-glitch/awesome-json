@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:59:24.370Z",
+  "updatedAt": "2026-12-04T22:34:27.914Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,42 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "c6fbc22b7c026f77b1",
+      "firstSeenAt": "2026-12-04T22:34:27.914Z",
+      "lastSeenAt": "2026-12-04T22:34:27.914Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "avis-et-alternatives-logicielles",
+      "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "url": "https://news.ycombinator.com/item?id=50762903",
+      "sourceName": "Hacker News",
+      "observedFact": "Adobe Acrobat Pro 2020 perpetual license no longer supported There&#x27;s a wealth of commercial graphic design software that&#x27;s available without subscription. I&#x27;ve never used Adobe software, in large part because I never needed to – because the alternatives were better and more interesting, and smaller software companies also need customers.",
+      "evidenceType": "PAYMENT",
+      "freshness": "Publié le 2026-12-04 ; collecté le 2026-12-04.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "MEDIUM",
+      "status": "UNREVIEWED"
+    },
+    {
+      "id": "84b5a49962012ecdaa",
+      "firstSeenAt": "2026-12-04T22:34:27.914Z",
+      "lastSeenAt": "2026-12-04T22:34:27.914Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "avis-et-alternatives-logicielles",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://news.ycombinator.com/item?id=50761738",
+      "sourceName": "Hacker News",
+      "observedFact": "Keeping HTTPS Connections Safe in Chrome That&#x27;s the thing; if NSA doesn&#x27;t have a back-door in ML-DSA&#x2F;ML-KEM, it would make sense for them to be indifferent towards or even recommend hybrids. Their previous position of being opposed to hybrids would be incredibly stupid. I&#x27;m not of the opinion that the NSA is likely to have a back-door. I find it hard to speculate about that so I prefer to not have",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2026-12-04 ; collecté le 2026-12-04.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "9dc7c8033333d2bac9",
       "firstSeenAt": "2026-12-04T14:59:24.370Z",
@@ -3575,42 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "be97f5ee56a5e5f54f",
-      "firstSeenAt": "2026-11-21T02:30:46.305Z",
-      "lastSeenAt": "2026-11-21T02:30:46.305Z",
-      "region": "Monde",
-      "language": "anglais",
-      "sourceFamily": "nouveaux-usages-developpeurs",
-      "title": "Rust Doesn't Have a Garbage Collector. It Has Something Stranger.",
-      "url": "https://dev.to/smtahosin/rust-doesnt-have-a-garbage-collector-it-has-something-stranger-2oan",
-      "sourceName": "DEV Community",
-      "observedFact": "Rust Doesn't Have a Garbage Collector. It Has Something Stranger. A visual guide to how Rust's compiler proves your memory is safe before your program ever runs. No garbage collector, no manual free(), no runtime cost.",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-11-17 ; collecté le 2026-11-21.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
-    },
-    {
-      "id": "865d1f1cac2a019241",
-      "firstSeenAt": "2026-11-21T02:30:46.305Z",
-      "lastSeenAt": "2026-11-21T02:30:46.305Z",
-      "region": "Monde",
-      "language": "anglais",
-      "sourceFamily": "nouveaux-usages-developpeurs",
-      "title": "High or Low Thinking? Gemini 4 and Gemma 4 on Hard Math, Cost First",
-      "url": "https://dev.to/gde/high-or-low-thinking-gemini-4-and-gemma-4-on-hard-math-cost-first-3091",
-      "sourceName": "DEV Community",
-      "observedFact": "High or Low Thinking? Gemini 4 and Gemma 4 on Hard Math, Cost First Seven models on the 15 problems of AIME 2025 I at their lowest and highest thinking settings, under a hard budget. The top setting cost 2.6 to 4.8 times as much on every paid model; Hydrogen, Carbon and Argon solved all 15 at either setting, and no score change was large enough to rule out chance on 15 problems.",
-      "evidenceType": "PAYMENT",
-      "freshness": "Publié le 2026-11-16 ; collecté le 2026-11-21.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "MEDIUM",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-04T14:59:24.370Z",
+    "at": "2026-12-04T22:34:27.914Z",
     "family": "avis-et-alternatives-logicielles",
     "region": "États-Unis / monde",
-    "newSignals": 5,
+    "newSignals": 2,
     "collectionError": null
   }
 }
