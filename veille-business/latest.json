@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "date": "2026-11-30",
+  "date": "2026-12-04",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
     {
-      "name": "The Comfortable Life Is Killing You",
+      "name": "Ask HN: How do independent engineers make a living from open-source work?",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "The Comfortable Life Is Killing You I do think too much comfort is not necessarily a good thing, and we often overlook the benefits of less comfort. This article is a bit long-winded but I am reminded of Eric Dean Wilson&#x27;s book &quot;After Cooling&quot; where he says that we&#x27;ve been conditioned to enjoy air-conditioning, rather than truly needing it all the time, and that came with its own social costs such",
-      "evidence": "Hacker News — Publié le 2026-11-28 ; collecté le 2026-11-28.",
+      "problem": "Ask HN: How do independent engineers make a living from open-source work? Yes and no. It depends on your audience. Have you seen how much money people are paying for MuleSoft? More than 80-90% of the work I was doing on MuleSoft was just proxies or very shallow APIs that were little more than dedicated proxies for specific use cases. NGINX is fine for cloud engineers and software developers, but its far too complex f",
+      "evidence": "Hacker News — Publié le 2026-12-01 ; collecté le 2026-12-04.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -21,16 +21,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50678784"
+          "url": "https://news.ycombinator.com/item?id=50714866"
         }
       ]
     },
     {
-      "name": "What's Left for Software Developers",
+      "name": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "What's Left for Software Developers Author here. &gt; So your advice for young aspiring developers is to focus on user experience, marketing and distribution? Not entirely. It&#x27;s to acknowledge that one part of building software has gotten much cheaper now. And find other places that they can put their developer skills to use that have become relatively more expensive. The three I mentioned just came to mind firs",
-      "evidence": "Hacker News — Publié le 2026-11-28 ; collecté le 2026-11-28.",
+      "problem": "Adobe Acrobat Pro 2020 perpetual license no longer supported So, my acrobat pro perpetual license also won’t work as of today. I followed the instructions and logged into my adobe account and reached a page that says the following: Your Adobe subscription is being cancelled Our Fraud Prevention specialists have detected that your redemption code or license was associated with misuse. To avoid disrupting your work, fi",
+      "evidence": "Hacker News — Publié le 2026-12-03 ; collecté le 2026-12-04.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -41,16 +41,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50678559"
+          "url": "https://news.ycombinator.com/item?id=50751791"
         }
       ]
     },
     {
-      "name": "Same Streets, Different Empires: The Hidden Narrative of Map Copyright",
+      "name": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Same Streets, Different Empires: The Hidden Narrative of Map Copyright &gt; The same fees for any work? A book, a film, a painting an operating system? The fee is simply an administrative fee, not too different from car registration in places with single-fee registration. The price increase is just a way to properly divide the cost among those who benefit from the service. The only reason books and operating systems ",
-      "evidence": "Hacker News — Publié le 2026-11-28 ; collecté le 2026-11-28.",
+      "problem": "Adobe Acrobat Pro 2020 perpetual license no longer supported So, my acrobat pro perpetual license also won’t work as of today. I followed the instructions and logged into my adobe account and reached a page that says the following: Your Adobe subscription is being cancelled Our Fraud Prevention specialists have detected that your redemption code or license was associated with misuse. To avoid disrupting your work, fi",
+      "evidence": "Hacker News — Publié le 2026-12-03 ; collecté le 2026-12-04.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -61,17 +61,17 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50676833"
+          "url": "https://news.ycombinator.com/item?id=50751783"
         }
       ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique github-et-demandes-fonctionnelles. 9 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique avis-et-alternatives-logicielles. 5 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "github-et-demandes-fonctionnelles",
+      "avis-et-alternatives-logicielles",
       "Sans ChatGPT"
     ]
   }
