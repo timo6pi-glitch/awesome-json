@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T14:27:45.092Z",
+  "updatedAt": "2026-12-05T22:20:48.853Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "d341ffd483b73c7ea3",
+      "firstSeenAt": "2026-12-05T22:20:48.853Z",
+      "lastSeenAt": "2026-12-05T22:20:48.853Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "avis-et-alternatives-logicielles",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://news.ycombinator.com/item?id=50776353",
+      "sourceName": "Hacker News",
+      "observedFact": "Google Play Integrity locks out alternative operating systems Companies that provide you with software don&#x27;t want you messing with their software. They only run software on the client side out of convenience. OS give them a way to ensure the user cannot modify the software and they like that guarantee. Ultimately it requires a fully trusted software stack to give them that and the first thing someone with full a",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2026-12-05 ; collecté le 2026-12-05.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "13bdf67d1d91d8cedd",
       "firstSeenAt": "2026-12-05T14:27:45.092Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "f74a678e50048e5be8",
-      "firstSeenAt": "2026-11-22T00:24:05.545Z",
-      "lastSeenAt": "2026-11-22T00:24:05.545Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "communautes-us",
-      "title": "Jensen Huang's fall is bad news for Silicon Valley's accelerationists",
-      "url": "https://news.ycombinator.com/item?id=50592626",
-      "sourceName": "Hacker News",
-      "observedFact": "Jensen Huang's fall is bad news for Silicon Valley's accelerationists &gt; If Jensen starts a new company in same field today, one day that company will be able to buy Nvidia I doubt it. He seems to mostly have been in right place right time. Remember that not too long ago Nvidia was just making graphics cards for PC gaming. Nvidia&#x2F;Jensen apparently did not themselves see the potential for non-gaming use of GPUs",
-      "evidenceType": "PAYMENT",
-      "freshness": "Publié le 2026-11-21 ; collecté le 2026-11-22.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "MEDIUM",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,7 +3631,7 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-05T14:27:45.092Z",
+    "at": "2026-12-05T22:20:48.853Z",
     "family": "avis-et-alternatives-logicielles",
     "region": "États-Unis / monde",
     "newSignals": 1,
