@@ -1,10 +1,30 @@
 {
   "version": 2,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
+    {
+      "name": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "Adobe Acrobat Pro 2020 perpetual license no longer supported There&#x27;s a wealth of commercial graphic design software that&#x27;s available without subscription. I&#x27;ve never used Adobe software, in large part because I never needed to – because the alternatives were better and more interesting, and smaller software companies also need customers.",
+      "evidence": "Hacker News — Publié le 2026-12-04 ; collecté le 2026-12-04.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50762903"
+        }
+      ]
+    },
     {
       "name": "Ask HN: How do independent engineers make a living from open-source work?",
       "verdict": "RECHERCHER",
@@ -44,31 +64,11 @@
           "url": "https://news.ycombinator.com/item?id=50751791"
         }
       ]
-    },
-    {
-      "name": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Adobe Acrobat Pro 2020 perpetual license no longer supported So, my acrobat pro perpetual license also won’t work as of today. I followed the instructions and logged into my adobe account and reached a page that says the following: Your Adobe subscription is being cancelled Our Fraud Prevention specialists have detected that your redemption code or license was associated with misuse. To avoid disrupting your work, fi",
-      "evidence": "Hacker News — Publié le 2026-12-03 ; collecté le 2026-12-04.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50751783"
-        }
-      ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique avis-et-alternatives-logicielles. 5 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique avis-et-alternatives-logicielles. 1 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
       "avis-et-alternatives-logicielles",

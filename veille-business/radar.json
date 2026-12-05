@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T22:34:27.914Z",
+  "updatedAt": "2026-12-05T14:27:45.092Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "13bdf67d1d91d8cedd",
+      "firstSeenAt": "2026-12-05T14:27:45.092Z",
+      "lastSeenAt": "2026-12-05T14:27:45.092Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "avis-et-alternatives-logicielles",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://news.ycombinator.com/item?id=50773467",
+      "sourceName": "Hacker News",
+      "observedFact": "Google Play Integrity locks out alternative operating systems This bullshittery doesn&#x27;t just impact alternative operating systems. I&#x27;ve never logged-in to Google Play and &quot;side loaded&quot; (read: installed) all the software on my Android phones myself. I expressly moved to the Android platform a few years ago because I could install and maintain software like I do on a PC. I&#x27;ve recently encounter",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2026-12-05 ; collecté le 2026-12-05.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "c6fbc22b7c026f77b1",
       "firstSeenAt": "2026-12-04T22:34:27.914Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "MEDIUM",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "9363542a9e0bbdec57",
-      "firstSeenAt": "2026-11-21T02:30:46.305Z",
-      "lastSeenAt": "2026-11-21T02:30:46.305Z",
-      "region": "Monde",
-      "language": "anglais",
-      "sourceFamily": "nouveaux-usages-developpeurs",
-      "title": "Five Palaces, One Model: Testing Google’s Gemini 4 Hydrogen in AI Studio",
-      "url": "https://dev.to/amananandrai/i-built-5-interactive-3d-palaces-with-googles-new-gemini-4-hydrogen-in-ai-studio-5g8h",
-      "sourceName": "DEV Community",
-      "observedFact": "Five Palaces, One Model: Testing Google’s Gemini 4 Hydrogen in AI Studio Last week Google shipped Gemini 4 Hydrogen, and within hours my X timeline was nothing but 3D scenes,...",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-11-17 ; collecté le 2026-11-21.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-04T22:34:27.914Z",
+    "at": "2026-12-05T14:27:45.092Z",
     "family": "avis-et-alternatives-logicielles",
     "region": "États-Unis / monde",
-    "newSignals": 2,
+    "newSignals": 1,
     "collectionError": null
   }
 }
