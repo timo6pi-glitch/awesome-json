@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:37:57.492Z",
+  "updatedAt": "2026-12-08T05:07:20.627Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,42 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "a347c9fea15afb53d2",
+      "firstSeenAt": "2026-12-08T05:07:20.627Z",
+      "lastSeenAt": "2026-12-08T05:07:20.627Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "travail-manuel-recurrent",
+      "title": "So all software is free as in money now?",
+      "url": "https://news.ycombinator.com/item?id=50803161",
+      "sourceName": "Hacker News",
+      "observedFact": "So all software is free as in money now? No, all software is not free as in money now. Maybe more software than in the past but there are still plenty of reasons software will cost money 1. Network support - Google Docs&#x2F;Sheets lets people co-edit. Apple iPhones, Google Photos let&#x27;s people make shared albums. Your vibe coded app will not unless you run a server ($$$) and get every person and customer to use ",
+      "evidenceType": "MANUAL_WORK",
+      "freshness": "Publié le 2026-12-08 ; collecté le 2026-12-08.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
+    {
+      "id": "5d95b83995538bea5d",
+      "firstSeenAt": "2026-12-08T05:07:20.627Z",
+      "lastSeenAt": "2026-12-08T05:07:20.627Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "travail-manuel-recurrent",
+      "title": "Ask HN: Which TV do you recommend for privacy?",
+      "url": "https://news.ycombinator.com/item?id=50331474",
+      "sourceName": "Hacker News",
+      "observedFact": "Ask HN: Which TV do you recommend for privacy? Avoid Vizio at all costs! I recently picked one up at Sam&#x27;s Club. Since my use was only to display an external HDMI source, I never even configured Wifi. Unfortunately, they&#x27;re now wise to this. If it detects its been offline for ten or so start-ups, the TV will &#x27;helpfully&#x27; force you into the Wifi config workflow on the next start. It seems to keep an",
+      "evidenceType": "PAYMENT",
+      "freshness": "Publié le 2026-11-02 ; collecté le 2026-12-08.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "MEDIUM",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "a7ff8d3c5aaac8242e",
       "firstSeenAt": "2026-12-07T15:37:57.492Z",
@@ -3575,42 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "80d17986e92eb9b1f9",
-      "firstSeenAt": "2026-11-22T22:30:09.992Z",
-      "lastSeenAt": "2026-11-22T22:30:09.992Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "avis-et-alternatives-logicielles",
-      "title": "Microsoft announces Windows Server 2028 with hardened security",
-      "url": "https://news.ycombinator.com/item?id=50583721",
-      "sourceName": "Hacker News",
-      "observedFact": "Microsoft announces Windows Server 2028 with hardened security Fixed it for you: I very much implore anyone who is part of the decision process of {software_type} software acquisitions to avoid using {microsoft_product} if you have the choice. It is painful to work with over many years and has been outclassed in many ways by free and open alternatives that are easy to adopt.",
-      "evidenceType": "PAIN",
-      "freshness": "Publié le 2026-11-20 ; collecté le 2026-11-22.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
-    },
-    {
-      "id": "00bca00fd0ef7ca537",
-      "firstSeenAt": "2026-11-22T22:30:09.992Z",
-      "lastSeenAt": "2026-11-22T22:30:09.992Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "avis-et-alternatives-logicielles",
-      "title": "Microsoft announces Windows Server 2028 with hardened security",
-      "url": "https://news.ycombinator.com/item?id=50582426",
-      "sourceName": "Hacker News",
-      "observedFact": "Microsoft announces Windows Server 2028 with hardened security I very much implore anyone who is part of the decision process of server software acquisitions to avoid using Windows Server if you have the choice. It is painful to work with over many years and has been outclassed in many ways by free and open alternatives that are easy to adopt. I say this as someone who has been responsible for server clusters for ove",
-      "evidenceType": "PAIN",
-      "freshness": "Publié le 2026-11-20 ; collecté le 2026-11-22.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-07T15:37:57.492Z",
-    "family": "github-et-demandes-fonctionnelles",
-    "region": "Monde",
-    "newSignals": 12,
+    "at": "2026-12-08T05:07:20.627Z",
+    "family": "travail-manuel-recurrent",
+    "region": "États-Unis / monde",
+    "newSignals": 2,
     "collectionError": null
   }
 }
