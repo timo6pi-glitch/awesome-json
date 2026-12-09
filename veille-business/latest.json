@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
     {
-      "name": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+      "name": "I am curious about the anti-AI motivations",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "To Catch an Uplift: Measuring the Impact of Ads on Netflix I have a Netflix subscription with ads that&#x27;s included with my internet provider. On the rare occasion I watch it, I find myself tuning out when the ads come on (which are frequent) and then because my attention is elsewhere I end up missing half the show I was watching too. So not only am I inattentive to the point the ads are worthless for me, the prod",
-      "evidence": "Hacker News — Publié le 2026-12-08 ; collecté le 2026-12-08.",
+      "problem": "I am curious about the anti-AI motivations Every time I hear someone say &quot;yeah but xyz used to be so much more expensive&quot;, I think &quot;wow think about how much less garbage there&#x27;d be if people properly valued their belongings!&quot; If textiles were still expensive, I bet there&#x27;d be far fewer burrito print plastic throw blankets sitting in dumps. I think about how much longer certain items coul",
+      "evidence": "Hacker News — Publié le 2026-12-09 ; collecté le 2026-12-09.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -21,16 +21,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50810701"
+          "url": "https://news.ycombinator.com/item?id=50824779"
         }
       ]
     },
     {
-      "name": "Security Update Regarding HashiCorp CI Systems",
+      "name": "Why are we taking AI executives seriously?",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Security Update Regarding HashiCorp CI Systems Here&#x27;s a quick and dirty list: * 2017 was Cloudbleed: which leaked cookies, passwords, tokens (the old security type not word2vec type) and internal keys due to a C parser rules they wrote themselves which used == instead of &gt;= (checking equality instead of bounds) and which was actually in place for years until a team migrated features onto the parser without ve",
-      "evidence": "Hacker News — Publié le 2026-12-08 ; collecté le 2026-12-08.",
+      "problem": "Why are we taking AI executives seriously? Being only six months ahead of the competition, while that competition greatly undercuts you on price, is not a good place to be! That lead could vanish quickly. Nothing guarantees that they&#x27;ll be able to continue advancing as they have been. I don&#x27;t buy the idea that capitalism means people always use the best of the best tools. Go look at any construction site, a",
+      "evidence": "Hacker News — Publié le 2026-12-09 ; collecté le 2026-12-09.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -41,16 +41,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50810264"
+          "url": "https://news.ycombinator.com/item?id=50824418"
         }
       ]
     },
     {
-      "name": "French chateau owner takes Google to court over fake reviews",
+      "name": "Ask HN: I'm burned out",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "French chateau owner takes Google to court over fake reviews Taking a step back, it seems like we&#x27;re not solving the real problem: &gt; Mr Salama told The Connexion: “The impact of false reviews – not just for me, but in general – is considerable. According to industry studies, when your rating drops by 10%, the resulting loss of revenue is in the region of 25-30%.” This combines badly with the complete disrespe",
-      "evidence": "Hacker News — Publié le 2026-12-08 ; collecté le 2026-12-08.",
+      "problem": "Ask HN: I'm burned out I burned out in November of 2024. I didn&#x27;t touch a computer for 5 to 6 months. Then returned to my chosen profession. And realized that the love for it was completely gone. I had accumulated so many stressed memories associated with it, that I didn&#x27;t get a payoff from it anymore. I persevered anyway, because the code hadn&#x27;t burned me out. People had. I myself had. And I realized ",
+      "evidence": "Hacker News — Publié le 2026-12-09 ; collecté le 2026-12-09.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -61,7 +61,7 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50810012"
+          "url": "https://news.ycombinator.com/item?id=50824324"
         }
       ]
     }
