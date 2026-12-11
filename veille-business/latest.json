@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
     {
-      "name": "I am curious about the anti-AI motivations",
+      "name": "Compromising Global Passport, Visa and Immigration Systems",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "I am curious about the anti-AI motivations Every time I hear someone say &quot;yeah but xyz used to be so much more expensive&quot;, I think &quot;wow think about how much less garbage there&#x27;d be if people properly valued their belongings!&quot; If textiles were still expensive, I bet there&#x27;d be far fewer burrito print plastic throw blankets sitting in dumps. I think about how much longer certain items coul",
-      "evidence": "Hacker News — Publié le 2026-12-09 ; collecté le 2026-12-09.",
+      "problem": "Compromising Global Passport, Visa and Immigration Systems GDS is unusual in that the career-boosting value of having them on your CV allows them to attract great perm staff despite the pay restrictions (though they always relied heavily on contractors and consultants, too). Harder to replicate that at, say, the DWP or DEFRA. The pay situation in government is unfortunate - it&#x27;s fine for junior-ish folk, but you",
+      "evidence": "Hacker News — Publié le 2026-12-11 ; collecté le 2026-12-11.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -21,16 +21,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50824779"
+          "url": "https://news.ycombinator.com/item?id=50855155"
         }
       ]
     },
     {
-      "name": "Why are we taking AI executives seriously?",
+      "name": "GitLab pushes a prompt injection to every instance",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Why are we taking AI executives seriously? Being only six months ahead of the competition, while that competition greatly undercuts you on price, is not a good place to be! That lead could vanish quickly. Nothing guarantees that they&#x27;ll be able to continue advancing as they have been. I don&#x27;t buy the idea that capitalism means people always use the best of the best tools. Go look at any construction site, a",
-      "evidence": "Hacker News — Publié le 2026-12-09 ; collecté le 2026-12-09.",
+      "problem": "GitLab pushes a prompt injection to every instance The agent is being given instructions by your own Gitlab instance, instructions which you weren&#x27;t told your instance was providing, and your agent is following them because of how agents work. If I say &quot;Go read https:&#x2F;&#x2F;private-gitlab.corp.internal&#x2F;blah&#x2F;blah &quot; which is software that I&#x27;m paying Gitlab for and hosting myself, I do",
+      "evidence": "Hacker News — Publié le 2026-12-11 ; collecté le 2026-12-11.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -41,16 +41,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50824418"
+          "url": "https://news.ycombinator.com/item?id=50854630"
         }
       ]
     },
     {
-      "name": "Ask HN: I'm burned out",
+      "name": "I'm Back to Daily-Driving a BlackBerry Kind Of",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Ask HN: I'm burned out I burned out in November of 2024. I didn&#x27;t touch a computer for 5 to 6 months. Then returned to my chosen profession. And realized that the love for it was completely gone. I had accumulated so many stressed memories associated with it, that I didn&#x27;t get a payoff from it anymore. I persevered anyway, because the code hadn&#x27;t burned me out. People had. I myself had. And I realized ",
-      "evidence": "Hacker News — Publié le 2026-12-09 ; collecté le 2026-12-09.",
+      "problem": "I'm Back to Daily-Driving a BlackBerry Kind Of You do need to draw a line. A small phone is light enough and versatile enough to be a good compromise. Most people - even farmers - never travel so far away from civilization that they can&#x27;t use a phone can get a real first aid kit, glass breaker, or whatever other tool they need in more than enough time. If you expect to have a heart attack you should have somebod",
+      "evidence": "Hacker News — Publié le 2026-12-11 ; collecté le 2026-12-11.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -61,7 +61,7 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50824324"
+          "url": "https://news.ycombinator.com/item?id=50854392"
         }
       ]
     }
