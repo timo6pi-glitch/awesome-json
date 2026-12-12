@@ -1,10 +1,50 @@
 {
   "version": 2,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
+    {
+      "name": "My bike was stolen. I tracked it down and got it back",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "My bike was stolen. I tracked it down and got it back This sounds like the problem we have with police enforcing traffic laws. They don&#x27;t, so everyone thinks they can make up their own rules. When I first started driving, I (like most) believed that I could exceed the speed limit while passing, that being in a hurry gave me the right to weave in and out of traffic at high speed, and generally do whatever the fuc",
+      "evidence": "Hacker News — Publié le 2026-12-12 ; collecté le 2026-12-12.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50863780"
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "GPT-6.3 Astra Im scraping a website once a day for some simple datapoints. So far, it worked perfectly &amp; supersmooth - it was really really great. Then, two weeks ago, they put a JS-challenge before every following request, making my until-then scraper to break, as it does not execute javascript. I tried with Opus 4.6, 4.8, 5.0 and 5.5 to integrate this challenge answer into my crawler - no chance! It rejected wi",
+      "evidence": "Hacker News — Publié le 2026-12-12 ; collecté le 2026-12-12.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50863238"
+        }
+      ]
+    },
     {
       "name": "Compromising Global Passport, Visa and Immigration Systems",
       "verdict": "RECHERCHER",
@@ -22,46 +62,6 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50855155"
-        }
-      ]
-    },
-    {
-      "name": "GitLab pushes a prompt injection to every instance",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "GitLab pushes a prompt injection to every instance The agent is being given instructions by your own Gitlab instance, instructions which you weren&#x27;t told your instance was providing, and your agent is following them because of how agents work. If I say &quot;Go read https:&#x2F;&#x2F;private-gitlab.corp.internal&#x2F;blah&#x2F;blah &quot; which is software that I&#x27;m paying Gitlab for and hosting myself, I do",
-      "evidence": "Hacker News — Publié le 2026-12-11 ; collecté le 2026-12-11.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50854630"
-        }
-      ]
-    },
-    {
-      "name": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "I'm Back to Daily-Driving a BlackBerry Kind Of You do need to draw a line. A small phone is light enough and versatile enough to be a good compromise. Most people - even farmers - never travel so far away from civilization that they can&#x27;t use a phone can get a real first aid kit, glass breaker, or whatever other tool they need in more than enough time. If you expect to have a heart attack you should have somebod",
-      "evidence": "Hacker News — Publié le 2026-12-11 ; collecté le 2026-12-11.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50854392"
         }
       ]
     }
