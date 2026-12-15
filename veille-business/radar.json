@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T05:42:59.635Z",
+  "updatedAt": "2026-12-15T02:03:56.552Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "117a5312df0a6d8db6",
+      "firstSeenAt": "2026-12-15T02:03:56.552Z",
+      "lastSeenAt": "2026-12-15T02:03:56.552Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "nouveaux-usages-developpeurs",
+      "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
+      "url": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
+      "sourceName": "DEV Community",
+      "observedFact": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All The café was open twenty-four hours a day, which sounds like a business plan and is mostly a staffing...",
+      "evidenceType": "MANUAL_WORK",
+      "freshness": "Publié le 2026-12-11 ; collecté le 2026-12-15.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "e954bd15f208ab49d1",
       "firstSeenAt": "2026-12-14T05:42:59.635Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "MEDIUM",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "93cf12df48646c5a5d",
-      "firstSeenAt": "2026-11-28T22:49:27.872Z",
-      "lastSeenAt": "2026-11-28T22:49:27.872Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "avis-et-alternatives-logicielles",
-      "title": "False computer-checked proofs",
-      "url": "https://news.ycombinator.com/item?id=50669641",
-      "sourceName": "Hacker News",
-      "observedFact": "False computer-checked proofs It is true soundness bugs have been found, and the Lean community spends effort on it. But this page doesn&#x27;t convey the gap between one incorrect verification and successfully misleading mathematicians about what is true: there are multiple checkers and you need bugs in all of them, without the input looking implausible on informal review. (For example, a DeepMind researcher created",
-      "evidenceType": "PAIN",
-      "freshness": "Publié le 2026-11-27 ; collecté le 2026-11-28.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-14T05:42:59.635Z",
-    "family": "travail-manuel-recurrent",
-    "region": "États-Unis / monde",
-    "newSignals": 7,
+    "at": "2026-12-15T02:03:56.552Z",
+    "family": "nouveaux-usages-developpeurs",
+    "region": "Monde",
+    "newSignals": 1,
     "collectionError": null
   }
 }
