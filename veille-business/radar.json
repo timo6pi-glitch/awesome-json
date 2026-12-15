@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T02:03:56.552Z",
+  "updatedAt": "2026-12-15T21:48:08.218Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,42 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "dcafd8411a755a51db",
+      "firstSeenAt": "2026-12-15T21:48:08.218Z",
+      "lastSeenAt": "2026-12-15T21:48:08.218Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "travail-manuel-recurrent",
+      "title": "Principles of Loop Engineering",
+      "url": "https://news.ycombinator.com/item?id=50904555",
+      "sourceName": "Hacker News",
+      "observedFact": "Principles of Loop Engineering To me it seems like any kind of human review is still the biggest bottleneck regardless of how fancy your automation workflow is. This means manual code&#x2F;change review of some sort and if you don&#x27;t do that there is the inevitable cognitive debt that will come back and haunt you at some point in the future when you realize nobody actually knows the code well enough to reliably d",
+      "evidenceType": "MANUAL_WORK",
+      "freshness": "Publié le 2026-12-15 ; collecté le 2026-12-15.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
+    {
+      "id": "0d0b8828568e31faf9",
+      "firstSeenAt": "2026-12-15T21:48:08.218Z",
+      "lastSeenAt": "2026-12-15T21:48:08.218Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "travail-manuel-recurrent",
+      "title": "The War Thunder Forum Closure",
+      "url": "https://news.ycombinator.com/item?id=50809337",
+      "sourceName": "Hacker News",
+      "observedFact": "The War Thunder Forum Closure I don&#x27;t really understand what&#x27;s the point of shutting it down. Operating a forum is probably very cheap, compared to the rest of expenses of a large game dev company. Nothing prevents them from keeping the forum while also having &quot;faster methods of communication&quot; in parallel. Maybe, moderating a forum is expensive? Or has it became expensive because of the overall in",
+      "evidenceType": "MANUAL_WORK",
+      "freshness": "Publié le 2026-12-08 ; collecté le 2026-12-15.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "117a5312df0a6d8db6",
       "firstSeenAt": "2026-12-15T02:03:56.552Z",
@@ -3575,42 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "258e0f58a8bf3746a7",
-      "firstSeenAt": "2026-11-29T03:46:50.969Z",
-      "lastSeenAt": "2026-11-29T03:46:50.969Z",
-      "region": "Monde",
-      "language": "anglais",
-      "sourceFamily": "changements-plateformes",
-      "title": "[cacheComponents] Activity component route preservation causes significant breakage in application logic, UI behavior and E2E tests",
-      "url": "https://github.com/vercel/next.js/issues/86577",
-      "sourceName": "GitHub vercel/next.js",
-      "observedFact": "[cacheComponents] Activity component route preservation causes significant breakage in application logic, UI behavior and E2E tests ### Link to the code that reproduces this issue https://github.com/SorooshGb/next16-activity-breakage-repro ### To Reproduce ### This reproduction demonstrates **3** issues caused by Activity-component–driven route preservation when `cacheComponents: true` is enabled 1. Clone the reprodu",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2025-11-27 ; collecté le 2026-11-29.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
-    },
-    {
-      "id": "33a04a50c78b120fd3",
-      "firstSeenAt": "2026-11-29T03:46:50.969Z",
-      "lastSeenAt": "2026-11-29T03:46:50.969Z",
-      "region": "Monde",
-      "language": "anglais",
-      "sourceFamily": "changements-plateformes",
-      "title": "Inconsistent Error Messaging / Handling in getStaticPaths",
-      "url": "https://github.com/vercel/next.js/issues/41281",
-      "sourceName": "GitHub vercel/next.js",
-      "observedFact": "Inconsistent Error Messaging / Handling in getStaticPaths ### Verify canary release - [X] I verified that the issue exists in the latest Next.js canary release ### Provide environment information Operating System: Platform: darwin Arch: arm64 Version: Darwin Kernel Version 21.0.1: Tue Sep 14 20:56:24 PDT 2021; root:xnu-8019.30.61~4/RELEASE_ARM64_T6000 Binaries: Node: 16.14.2 npm: 8.5.0 Yarn: 1.22.19 pnpm: N/A Relevan",
-      "evidenceType": "PLATFORM_CHANGE",
-      "freshness": "Publié le 2022-10-08 ; collecté le 2026-11-29.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "MEDIUM",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-15T02:03:56.552Z",
-    "family": "nouveaux-usages-developpeurs",
-    "region": "Monde",
-    "newSignals": 1,
+    "at": "2026-12-15T21:48:08.218Z",
+    "family": "travail-manuel-recurrent",
+    "region": "États-Unis / monde",
+    "newSignals": 2,
     "collectionError": null
   }
 }
