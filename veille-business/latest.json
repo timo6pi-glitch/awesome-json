@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
     {
-      "name": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+      "name": "Ask HN: Who wants to be hired? (December 2026)",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps Hi HN, Microapps is a fully-local, free, open-source, desktop app, where agents can build small personal apps for you. You don&#x27;t have to download a Todo app, fitness tracker and so on, just build it the way you like it. Think Microsoft Word, but for apps. It doesn&#x27;t come with its own agent, you have to connect your local agent tools li",
-      "evidence": "Hacker News — Publié le 2026-12-17 ; collecté le 2026-12-17.",
+      "problem": "Ask HN: Who wants to be hired? (December 2026) Location: Brazil (UTC-3) Remote: Yes (worldwide, B2B&#x2F;contractor preferred) Willing to relocate: Yes (requires visa sponsorship) Technologies: Python, LLMs (OpenAI, Anthropic, Gemini), RAG, AI Agents, Qdrant (Vector DB), LiteLLM, Structured Outputs, n8n, REST APIs, Webhooks, Playwright, SQL, Docker, Git, Power BI Résumé&#x2F;CV: https:&#x2F;&#x2F;linkedin.com&#x2F;in",
+      "evidence": "Hacker News — Publié le 2026-12-01 ; collecté le 2026-12-18.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -21,16 +21,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50930945"
+          "url": "https://news.ycombinator.com/item?id=50716755"
         }
       ]
     },
     {
-      "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "name": "Own Your Phone",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving &gt; The saddest part about this whole thing, is that C-22 was tabled in March of this year, and made its rounds through the House and Senate in virtual silence from the media, and the public. People only woke up today, when its all too late. Media is mostly corporate now and this is great for corporations. They are the biggest trackers a",
-      "evidence": "Hacker News — Publié le 2026-12-17 ; collecté le 2026-12-17.",
+      "problem": "Own Your Phone &gt;Are there any alternatives which can offer the same guarantees without enabling corporate gatekeeping? No; therefore the right answer is to embrace liberty and eschew attestation, something for which the largest incentive on consumer devices is lock-in. You should not be paying for [and playing] software [games] which do not respect your sovereign ownership of execution. By accepting that deal to &",
+      "evidence": "Hacker News — Publié le 2026-12-17 ; collecté le 2026-12-18.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -41,16 +41,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50930233"
+          "url": "https://news.ycombinator.com/item?id=50935354"
         }
       ]
     },
     {
-      "name": "Show HN: Klistra – Make launch videos and product demos, all in one AI studio",
+      "name": "Unshredding the Epstein Files",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Show HN: Klistra – Make launch videos and product demos, all in one AI studio Thanks! I agree, the models have gotten really good, and Klistra uses a similar pipeline to Claude + Remotion under the hood. It doesn&#x27;t use Remotion, but it&#x27;s currently running on Opus 5.5. What I tried to do with this project was make it more accessible and integrate all the supporting tooling into one studio with a purpose-buil",
-      "evidence": "Hacker News — Publié le 2026-11-21 ; collecté le 2026-12-14.",
+      "problem": "Unshredding the Epstein Files Wouldn&#x27;t be surprised if a lot of the chaos of the last decade or so is because his former handlers with CIA (and whoever else) lost control of him and his network, and the material started falling into the hands of the Russians. The depressing part of this admittedly mostly imaginary narrative is that the Epstein blackmail network had been, effectively, underpinning the entire post",
+      "evidence": "Hacker News — Publié le 2026-12-18 ; collecté le 2026-12-18.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -61,17 +61,17 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50590824"
+          "url": "https://news.ycombinator.com/item?id=50945275"
         }
       ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique communautes-us. 8 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique travail-manuel-recurrent. 12 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "communautes-us",
+      "travail-manuel-recurrent",
       "Sans ChatGPT"
     ]
   }
