@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T13:59:19.568Z",
+  "updatedAt": "2026-12-18T18:59:14.953Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,60 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "2c955f138de9ed7598",
+      "firstSeenAt": "2026-12-18T18:59:14.953Z",
+      "lastSeenAt": "2026-12-18T18:59:14.953Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "nouveaux-usages-developpeurs",
+      "title": "I Hit 10,000 Followers and 50,000 Reads! 🎉",
+      "url": "https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0",
+      "sourceName": "DEV Community",
+      "observedFact": "I Hit 10,000 Followers and 50,000 Reads! 🎉 I refreshed the page. Then I refreshed it again, because surely dev.to was broken. It wasn't. 10,000...",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2026-12-16 ; collecté le 2026-12-18.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
+    {
+      "id": "90ac26f0cf71b31109",
+      "firstSeenAt": "2026-12-18T18:59:14.953Z",
+      "lastSeenAt": "2026-12-18T18:59:14.953Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "nouveaux-usages-developpeurs",
+      "title": "What did you delete that made your project better?",
+      "url": "https://dev.to/userxnom/what-did-you-delete-that-made-your-project-better-438a",
+      "sourceName": "DEV Community",
+      "observedFact": "What did you delete that made your project better? Deleting code feels like admitting the hours were wasted, so most of us keep the feature, the...",
+      "evidenceType": "MANUAL_WORK",
+      "freshness": "Publié le 2026-12-16 ; collecté le 2026-12-18.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
+    {
+      "id": "b65e7a2daff04ad470",
+      "firstSeenAt": "2026-12-18T18:59:14.953Z",
+      "lastSeenAt": "2026-12-18T18:59:14.953Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "nouveaux-usages-developpeurs",
+      "title": "What happened when I pointed a Valkey replica at my Redis primary",
+      "url": "https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9",
+      "sourceName": "DEV Community",
+      "observedFact": "What happened when I pointed a Valkey replica at my Redis primary I pointed a Valkey 9.2 replica at a live Redis 8.4 primary to see if a REPLICAOF migration actually works. It failed in all 3 trials, the reverse direction synced cleanly in under 6 seconds, and the usual DUMP/RESTORE workaround failed both ways too.",
+      "evidenceType": "PLATFORM_CHANGE",
+      "freshness": "Publié le 2026-12-17 ; collecté le 2026-12-18.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "MEDIUM",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "c0191bc898a9eb804f",
       "firstSeenAt": "2026-12-18T13:59:19.568Z",
@@ -3557,60 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "89396faca001afaadd",
-      "firstSeenAt": "2026-12-06T13:38:41.110Z",
-      "lastSeenAt": "2026-12-06T13:38:41.110Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "travail-manuel-recurrent",
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50764691",
-      "sourceName": "Hacker News",
-      "observedFact": "Ask HN: Who wants to be hired? (December 2026) Location: Puducherry, India Remote: Yes, worldwide Willing to relocate: No Technologies: C#, .NET, Node.js, Angular, React, TypeScript, JavaScript, Azure, Microservices, REST APIs, MongoDB, Redis, SignalR, AI&#x2F;LLM integrations, MCP Résumé&#x2F;CV: https:&#x2F;&#x2F;ashvolt.github.io&#x2F;resume&#x2F; Email: pragashvenkat@gmail.com 9+ years of experience building scal",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-12-04 ; collecté le 2026-12-06.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
-    },
-    {
-      "id": "b0a5cda1e972ac3997",
-      "firstSeenAt": "2026-12-06T13:38:41.110Z",
-      "lastSeenAt": "2026-12-06T13:38:41.110Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "travail-manuel-recurrent",
-      "title": "Personal Finance in Claude",
-      "url": "https://news.ycombinator.com/item?id=50755462",
-      "sourceName": "Hacker News",
-      "observedFact": "Personal Finance in Claude Monarch Money has an MCP server, and the same plaid integration &#x2F; etc that Anthropic is going to set up here. https:&#x2F;&#x2F;www.monarch.com&#x2F; I really love this workflow, it&#x27;s entirely non-manual, completely local on cron jobs, but uses fin data straight from the source.",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-12-04 ; collecté le 2026-12-06.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
-    },
-    {
-      "id": "84029a4d6304f3b9b0",
-      "firstSeenAt": "2026-12-06T13:38:41.110Z",
-      "lastSeenAt": "2026-12-06T13:38:41.110Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "travail-manuel-recurrent",
-      "title": "AurionMail: E2EE suite (CryptPad/Stalwart) with single-password UX",
-      "url": "https://news.ycombinator.com/item?id=50742761",
-      "sourceName": "Hacker News",
-      "observedFact": "AurionMail: E2EE suite (CryptPad/Stalwart) with single-password UX * 1 point by remiiiii 11 hours ago [–] Hey everyone! I’ve always faced a dilemma when setting up secure tools for non-technical friends: they love the usability of Proton, but I want 100% open-source, self-hosted control and open standards. The main issue is that combining E2E encrypted docs (like CryptPad) and E2E encrypted mail usually meant managin",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-12-03 ; collecté le 2026-12-06.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-18T13:59:19.568Z",
-    "family": "travail-manuel-recurrent",
-    "region": "États-Unis / monde",
-    "newSignals": 12,
+    "at": "2026-12-18T18:59:14.953Z",
+    "family": "nouveaux-usages-developpeurs",
+    "region": "Monde",
+    "newSignals": 3,
     "collectionError": null
   }
 }
