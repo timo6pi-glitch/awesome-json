@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T19:08:57.104Z",
+  "updatedAt": "2026-12-19T22:16:05.742Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "24928a3194e098a699",
+      "firstSeenAt": "2026-12-19T22:16:05.742Z",
+      "lastSeenAt": "2026-12-19T22:16:05.742Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "avis-et-alternatives-logicielles",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://news.ycombinator.com/item?id=50965429",
+      "sourceName": "Hacker News",
+      "observedFact": "GTA VI Now Playable at 30 FPS on Linux Stallman started the movement but he never claimed it wasn’t Xerox’s right to do what they did. Instead, he came up with his own alternative and hoped manufacturers would take him up on it. Stallman did the right thing here—he invented something new and let the market decide. He has never said that non-free software should be impermissible. You still haven’t explained why you’re",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2026-12-19 ; collecté le 2026-12-19.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "6efd2dccaaba8dcb73",
       "firstSeenAt": "2026-12-19T19:08:57.104Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "MEDIUM",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "150465591213a7fe15",
-      "firstSeenAt": "2026-12-08T16:50:38.544Z",
-      "lastSeenAt": "2026-12-08T16:50:38.544Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "communautes-us",
-      "title": "Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50808987",
-      "sourceName": "Hacker News",
-      "observedFact": "Ten years ago I asked HN for help My opinion. ADHD is a cluster of symptoms rather than a specific condition. I believe the vast majority of cases are people living in chronic stress due to poor preparation for a world that&#x27;s changing too quickly to keep up, and there&#x27;s nowhere to go or get help until burnout leads people to the medical industry. This is traumatic in it&#x27;s own right. Therefore the prese",
-      "evidenceType": "PAIN",
-      "freshness": "Publié le 2026-12-08 ; collecté le 2026-12-08.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-19T19:08:57.104Z",
-    "family": "changements-plateformes",
-    "region": "Monde",
-    "newSignals": 2,
+    "at": "2026-12-19T22:16:05.742Z",
+    "family": "avis-et-alternatives-logicielles",
+    "region": "États-Unis / monde",
+    "newSignals": 1,
     "collectionError": null
   }
 }
