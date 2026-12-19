@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:17:27.368Z",
+  "updatedAt": "2026-12-19T19:08:57.104Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,42 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "6efd2dccaaba8dcb73",
+      "firstSeenAt": "2026-12-19T19:08:57.104Z",
+      "lastSeenAt": "2026-12-19T19:08:57.104Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "changements-plateformes",
+      "title": "Debugger not binding breakpoints in VSCode in server components, using official Next.js debugger setup",
+      "url": "https://github.com/vercel/next.js/issues/62008",
+      "sourceName": "GitHub vercel/next.js",
+      "observedFact": "Debugger not binding breakpoints in VSCode in server components, using official Next.js debugger setup ### Link to the code that reproduces this issue https://github.com/andrewmartin/nextjs-example ### To Reproduce 1. Open the code in `VSCode` 2. Add a breakpoint in any server side files 3. Open the \"Run and Debug\" panel 4. Select \"Next.js: debug full stack\" and press \"F5\" or the play button 5. Note that breakpoints ",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2024-02-13 ; collecté le 2026-12-19.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
+    {
+      "id": "5ff3bc0288db067ec8",
+      "firstSeenAt": "2026-12-19T19:08:57.104Z",
+      "lastSeenAt": "2026-12-19T19:08:57.104Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "changements-plateformes",
+      "title": "`@next/next/no-html-link-for-pages` rule does not work with `pageExtensions`",
+      "url": "https://github.com/vercel/next.js/issues/53473",
+      "sourceName": "GitHub vercel/next.js",
+      "observedFact": "`@next/next/no-html-link-for-pages` rule does not work with `pageExtensions` ### Verify canary release - [X] I verified that the issue exists in the latest Next.js canary release ### Provide environment information ```bash Operating System: Platform: darwin Arch: arm64 Version: Darwin Kernel Version 22.5.0: Thu Jun 8 22:22:20 PDT 2023; root:xnu-8796.121.3~7/RELEASE_ARM64_T6000 Binaries: Node: 18.14.2 npm: 9.8.1 Yarn:",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2023-08-02 ; collecté le 2026-12-19.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "aff493d6f0a2f81e37",
       "firstSeenAt": "2026-12-19T14:17:27.368Z",
@@ -3575,42 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "0f90b1f644f467c118",
-      "firstSeenAt": "2026-12-08T16:50:38.544Z",
-      "lastSeenAt": "2026-12-08T16:50:38.544Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "communautes-us",
-      "title": "Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50808947",
-      "sourceName": "Hacker News",
-      "observedFact": "Ten years ago I asked HN for help At the risk of sounding insensitive, you are mischaracterizing and hijacking the OP for your own agenda. There was no mention of trouble finding help, it was mere denial of needing it. Having said that, I&#x27;ll bite, for I&#x27;ve supported a number of people who need(ed) counseling or more and know a number of people in the mental health fields. Yes, it is relatively hard to find,",
-      "evidenceType": "PAIN",
-      "freshness": "Publié le 2026-12-08 ; collecté le 2026-12-08.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
-    },
-    {
-      "id": "bda9b80a455b5542c0",
-      "firstSeenAt": "2026-12-08T16:50:38.544Z",
-      "lastSeenAt": "2026-12-08T16:50:38.544Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "communautes-us",
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://news.ycombinator.com/item?id=50808865",
-      "sourceName": "Hacker News",
-      "observedFact": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures It&#x27;s exactly the same with programming. I recently started applying agents to some old hobby projects of mine, and they&#x27;ve made huge leaps on them within hours&#x2F;days which would have taken me days&#x2F;weeks&#x2F;months to achieve depending on the specific case. I have mixed feelings about it - it&#x27;s really cool to make p",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-12-08 ; collecté le 2026-12-08.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-19T14:17:27.368Z",
-    "family": "avis-et-alternatives-logicielles",
-    "region": "États-Unis / monde",
-    "newSignals": 4,
+    "at": "2026-12-19T19:08:57.104Z",
+    "family": "changements-plateformes",
+    "region": "Monde",
+    "newSignals": 2,
     "collectionError": null
   }
 }
