@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
     {
-      "name": "Ask HN: Who wants to be hired? (December 2026)",
+      "name": "Gmail \"Send as\" for third-party accounts is staying",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Ask HN: Who wants to be hired? (December 2026) Location: Brazil (UTC-3) Remote: Yes (worldwide, B2B&#x2F;contractor preferred) Willing to relocate: Yes (requires visa sponsorship) Technologies: Python, LLMs (OpenAI, Anthropic, Gemini), RAG, AI Agents, Qdrant (Vector DB), LiteLLM, Structured Outputs, n8n, REST APIs, Webhooks, Playwright, SQL, Docker, Git, Power BI Résumé&#x2F;CV: https:&#x2F;&#x2F;linkedin.com&#x2F;in",
-      "evidence": "Hacker News — Publié le 2026-12-01 ; collecté le 2026-12-18.",
+      "problem": "Gmail \"Send as\" for third-party accounts is staying When they launched, they were free (most other providers except hotmail or your ISP were paid) and the dynamic HTML they had was state of the art. Even BYOD was free. They also offered massive storage and very limited beta codes - there was a short period where getting a beta code was like getting a golden ticket, everyone was vying for one. Google was also a cool, ",
+      "evidence": "Hacker News — Publié le 2026-12-19 ; collecté le 2026-12-19.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -21,16 +21,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50716755"
+          "url": "https://news.ycombinator.com/item?id=50962525"
         }
       ]
     },
     {
-      "name": "Own Your Phone",
+      "name": "New versions of CockroachDB are going to be closed source",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Own Your Phone &gt;Are there any alternatives which can offer the same guarantees without enabling corporate gatekeeping? No; therefore the right answer is to embrace liberty and eschew attestation, something for which the largest incentive on consumer devices is lock-in. You should not be paying for [and playing] software [games] which do not respect your sovereign ownership of execution. By accepting that deal to &",
-      "evidence": "Hacker News — Publié le 2026-12-17 ; collecté le 2026-12-18.",
+      "problem": "New versions of CockroachDB are going to be closed source For those looking for an open-source postgresql compatible distributed database, look into ydb (website ydb.tech). What i find very cool is that they feature independently scalable storage and compute layers by just adding more nodes. The business model looks very sustainable as its championed by Yandex using an open-core business model. the paid layer is abou",
+      "evidence": "Hacker News — Publié le 2026-12-19 ; collecté le 2026-12-19.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -41,16 +41,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50935354"
+          "url": "https://news.ycombinator.com/item?id=50962405"
         }
       ]
     },
     {
-      "name": "Unshredding the Epstein Files",
+      "name": "Condemn Alpöge and Anthropic's anti-scientific behavior",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Unshredding the Epstein Files Wouldn&#x27;t be surprised if a lot of the chaos of the last decade or so is because his former handlers with CIA (and whoever else) lost control of him and his network, and the material started falling into the hands of the Russians. The depressing part of this admittedly mostly imaginary narrative is that the Epstein blackmail network had been, effectively, underpinning the entire post",
-      "evidence": "Hacker News — Publié le 2026-12-18 ; collecté le 2026-12-18.",
+      "problem": "Condemn Alpöge and Anthropic's anti-scientific behavior Given that you have ignored multiple times I have asked you how else this system is supposed to work, I&#x27;m fairly confident that you are indeed trolling. In the unlikely case you&#x27;re actually sincere: students (and most other professions) are not doing original work. If 10 students all provide the same answer (without plagiarism), they will end up with (",
+      "evidence": "Hacker News — Publié le 2026-12-19 ; collecté le 2026-12-19.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -61,17 +61,17 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50945275"
+          "url": "https://news.ycombinator.com/item?id=50962134"
         }
       ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique travail-manuel-recurrent. 12 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique communautes-us. 12 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "travail-manuel-recurrent",
+      "communautes-us",
       "Sans ChatGPT"
     ]
   }
