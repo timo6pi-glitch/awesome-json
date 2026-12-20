@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T01:09:57.552Z",
+  "updatedAt": "2026-12-20T06:32:33.194Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "6019e73fca42abd7d7",
+      "firstSeenAt": "2026-12-20T06:32:33.194Z",
+      "lastSeenAt": "2026-12-20T06:32:33.194Z",
+      "region": "États-Unis / monde",
+      "language": "anglais",
+      "sourceFamily": "avis-et-alternatives-logicielles",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://news.ycombinator.com/item?id=50972519",
+      "sourceName": "Hacker News",
+      "observedFact": "MIT + NO CLAUDE License (MITNC-1.0) I wonder if there is another way: a licence on library code that only allows linking as long as the codebase has not been modified by an LLM trained with more than X compute. The violation would then not be on Anthropic for its training (which seems to ignore copyright), but on the user for linking the code the LLM generates (using the same protection that GPL and related licences ",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2026-12-20 ; collecté le 2026-12-20.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "8d35795a1d7ac5f19e",
       "firstSeenAt": "2026-12-20T01:09:57.552Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "222d44ed1112ceb9b0",
-      "firstSeenAt": "2026-12-08T16:50:38.544Z",
-      "lastSeenAt": "2026-12-08T16:50:38.544Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "communautes-us",
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50809086",
-      "sourceName": "Hacker News",
-      "observedFact": "Ask HN: Is learning a waste of time? Ob the outside sure. My team has an intrinsic quality and maintainability desire though, we are judging each other where one-shot tooling is ok and where production code has to be excellent. Just found a hard to spot edge case when having Claude challenge our algorithm core with TLA+. It is hard to get a design document that helps both humans and machines, but it&#x27;s doable wit",
-      "evidenceType": "PAIN",
-      "freshness": "Publié le 2026-12-08 ; collecté le 2026-12-08.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,9 +3631,9 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-20T01:09:57.552Z",
-    "family": "communautes-chine-asie",
-    "region": "Chine / Asie",
+    "at": "2026-12-20T06:32:33.194Z",
+    "family": "avis-et-alternatives-logicielles",
+    "region": "États-Unis / monde",
     "newSignals": 1,
     "collectionError": null
   }
