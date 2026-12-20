@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
     {
-      "name": "Gmail \"Send as\" for third-party accounts is staying",
+      "name": "Ask HN: Who wants to be hired? (December 2026)",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Gmail \"Send as\" for third-party accounts is staying When they launched, they were free (most other providers except hotmail or your ISP were paid) and the dynamic HTML they had was state of the art. Even BYOD was free. They also offered massive storage and very limited beta codes - there was a short period where getting a beta code was like getting a golden ticket, everyone was vying for one. Google was also a cool, ",
-      "evidence": "Hacker News — Publié le 2026-12-19 ; collecté le 2026-12-19.",
+      "problem": "Ask HN: Who wants to be hired? (December 2026) Location: India (IST, UTC+5:30) Remote: Yes, seeking paid remote roles Willing to relocate: Prefer remote from India Technologies: JavaScript, React, Next.js, Python Portfolio: https:&#x2F;&#x2F;vinxyak.com&#x2F; Résumé: Available on request Email: vinayakagrawalw@gmail.com I’m Vinayak, a B.Tech grad looking for a junior full-stack or Founder’s Associate &#x2F; Startup O",
+      "evidence": "Hacker News — Publié le 2026-12-06 ; collecté le 2026-12-20.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -21,16 +21,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50962525"
+          "url": "https://news.ycombinator.com/item?id=50786633"
         }
       ]
     },
     {
-      "name": "New versions of CockroachDB are going to be closed source",
+      "name": "Ask HN: Who wants to be hired? (December 2026)",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "New versions of CockroachDB are going to be closed source For those looking for an open-source postgresql compatible distributed database, look into ydb (website ydb.tech). What i find very cool is that they feature independently scalable storage and compute layers by just adding more nodes. The business model looks very sustainable as its championed by Yandex using an open-core business model. the paid layer is abou",
-      "evidence": "Hacker News — Publié le 2026-12-19 ; collecté le 2026-12-19.",
+      "problem": "Ask HN: Who wants to be hired? (December 2026) Location: Lisbon, Portugal (GMT+0&#x2F;+1) Remote: Yes Willing to relocate: Willing to travel 2 weeks&#x2F;mo on-site globally Technologies: Typescript, React, TanStack Start, Next.js, PostgreSQL, pgvector, Redis, Docker, Drizzle ORM, Zod, Zustand, TanStack Query, Tailwind CSS, Plasmo, Vite, Astro, Expo, AI SDK, Python, TensorFlow, scikit-learn, Pandas, Deck.gl, AWS, GCP",
+      "evidence": "Hacker News — Publié le 2026-12-05 ; collecté le 2026-12-20.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -41,15 +41,15 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50962405"
+          "url": "https://news.ycombinator.com/item?id=50778715"
         }
       ]
     },
     {
-      "name": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "name": "Expanding our safeguards on AI research",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Condemn Alpöge and Anthropic's anti-scientific behavior Given that you have ignored multiple times I have asked you how else this system is supposed to work, I&#x27;m fairly confident that you are indeed trolling. In the unlikely case you&#x27;re actually sincere: students (and most other professions) are not doing original work. If 10 students all provide the same answer (without plagiarism), they will end up with (",
+      "problem": "Expanding our safeguards on AI research This is much more egregious than what MS and goog were investigated for, and were close to being split &#x2F; forced to sell parts of their business (MS didn&#x27;t forbid other browsers from being installed they just made theirs the default and had dark patterns in promoting theirs, and goog didn&#x27;t prohibit searching for alternatives, they just used their money to push th",
       "evidence": "Hacker News — Publié le 2026-12-19 ; collecté le 2026-12-19.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
@@ -61,17 +61,17 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50962134"
+          "url": "https://news.ycombinator.com/item?id=50961927"
         }
       ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique communautes-us. 12 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique travail-manuel-recurrent. 12 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "communautes-us",
+      "travail-manuel-recurrent",
       "Sans ChatGPT"
     ]
   }
