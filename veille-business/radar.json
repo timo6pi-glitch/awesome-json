@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T22:16:05.742Z",
+  "updatedAt": "2026-12-20T01:09:57.552Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "8d35795a1d7ac5f19e",
+      "firstSeenAt": "2026-12-20T01:09:57.552Z",
+      "lastSeenAt": "2026-12-20T01:09:57.552Z",
+      "region": "Chine / Asie",
+      "language": "chinois",
+      "sourceFamily": "communautes-chine-asie",
+      "title": "分享一个我做的 Herdr 插件，方便在多台机器上同时管理大量 Agent",
+      "url": "https://www.v2ex.com/t/1265991",
+      "sourceName": "V2EX",
+      "observedFact": "分享一个我做的 Herdr 插件，方便在多台机器上同时管理大量 Agent 我经常在 Mac 和远程机器上同时开着同一个项目。一个 Pi 在改代码，一个在跑测试，另一个已经回了我一句“查完了”，展开一看，它派出去的子任务还在跑。 这时候我最想知道两件事。**刚才改的那份代码在哪台机器上？现在有谁在等我回答？** ![8 台模拟机器和 32 个 Agent 的侧栏演示](https://raw.githubusercontent.com/jwu/herdr-sidebar-mods/a8f360f4c58f2cdb224a4de8fb7eb783c0174ec6/docs/sidebar-full.png) 上图是用模拟数据搭的例子，8 台机器、32 个有窗格的 Agent，另外还有几个后台子任务。为了方便对照，我把两个面板并排放了。平时用的时候，左侧上半部分是 **Spaces**，按机器找项目，下半部分是 **Agents**",
+      "evidenceType": "MANUAL_WORK",
+      "freshness": "Publié le 2026-12-19 ; collecté le 2026-12-20.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "24928a3194e098a699",
       "firstSeenAt": "2026-12-19T22:16:05.742Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "95721d94ba95aac550",
-      "firstSeenAt": "2026-12-08T16:50:38.544Z",
-      "lastSeenAt": "2026-12-08T16:50:38.544Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "communautes-us",
-      "title": "Ask HN: How do I make less mistakes?",
-      "url": "https://news.ycombinator.com/item?id=50809053",
-      "sourceName": "Hacker News",
-      "observedFact": "Ask HN: How do I make less mistakes? My &#x27;recipe&#x27; is to make lots of mistakes, embarrassing ones, that will make you sure avoiding those again. This way, I am slow too. I have to look not twice but several times around, again, and again, at every small steps. But I am a proud slow :-) I am basically unemployable compared to the HN crowd. Still, I never been fired. Partly, because those employing me were in a",
-      "evidenceType": "PAYMENT",
-      "freshness": "Publié le 2026-12-08 ; collecté le 2026-12-08.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "MEDIUM",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,9 +3631,9 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-19T22:16:05.742Z",
-    "family": "avis-et-alternatives-logicielles",
-    "region": "États-Unis / monde",
+    "at": "2026-12-20T01:09:57.552Z",
+    "family": "communautes-chine-asie",
+    "region": "Chine / Asie",
     "newSignals": 1,
     "collectionError": null
   }
