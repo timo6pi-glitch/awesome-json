@@ -1,10 +1,30 @@
 {
   "version": 2,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
+    {
+      "name": "It's already too late",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "It's already too late I think a lot of comments here are missing the point, or I&#x27;m missing the point they&#x27;re making. Either way. The problem that Geohot is presenting here is that central AI providers like Anthropic, Google and OpenAI are already telling you that they will not give you fully powerful models that can aid in biological, software security, and AI research. On the surface, it sounds innocuous, ",
+      "evidence": "Hacker News — Publié le 2026-12-20 ; collecté le 2026-12-20.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50979824"
+        }
+      ]
+    },
     {
       "name": "Ask HN: Who wants to be hired? (December 2026)",
       "verdict": "RECHERCHER",
@@ -44,34 +64,14 @@
           "url": "https://news.ycombinator.com/item?id=50778715"
         }
       ]
-    },
-    {
-      "name": "Expanding our safeguards on AI research",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Expanding our safeguards on AI research This is much more egregious than what MS and goog were investigated for, and were close to being split &#x2F; forced to sell parts of their business (MS didn&#x27;t forbid other browsers from being installed they just made theirs the default and had dark patterns in promoting theirs, and goog didn&#x27;t prohibit searching for alternatives, they just used their money to push th",
-      "evidence": "Hacker News — Publié le 2026-12-19 ; collecté le 2026-12-19.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50961927"
-        }
-      ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique travail-manuel-recurrent. 12 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique nouveaux-usages-developpeurs. 0 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "travail-manuel-recurrent",
+      "nouveaux-usages-developpeurs",
       "Sans ChatGPT"
     ]
   }
