@@ -1,10 +1,30 @@
 {
   "version": 2,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
+    {
+      "name": "Lane C: Actions and dependency installation - pnpm cache, frozen lockfile, Gradle/Maven reuse",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "Lane C: Actions and dependency installation - pnpm cache, frozen lockfile, Gradle/Maven reuse **Parent: #269. Lane C of the Engineering Efficiency Initiative.** **Objective:** stop paying for the same downloads, installs and builds on every run. **Problem, with evidence:** - **CI median 284s and P90 733.5s (n=50). The P90 is 2.6x the median, which is the shape of a run that sometimes re-installs everything.** - **The",
+      "evidence": "GitHub Issues — Publié le 2026-12-20 ; collecté le 2026-12-23.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "GitHub Issues",
+          "url": "https://github.com/avuny/workout/issues/272"
+        }
+      ]
+    },
     {
       "name": "Calendar and Contacts Trashbin",
       "verdict": "RECHERCHER",
@@ -44,34 +64,14 @@
           "url": "https://news.ycombinator.com/item?id=50979824"
         }
       ]
-    },
-    {
-      "name": "Ask HN: Who wants to be hired? (December 2026)",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Ask HN: Who wants to be hired? (December 2026) Location: India (IST, UTC+5:30) Remote: Yes, seeking paid remote roles Willing to relocate: Prefer remote from India Technologies: JavaScript, React, Next.js, Python Portfolio: https:&#x2F;&#x2F;vinxyak.com&#x2F; Résumé: Available on request Email: vinayakagrawalw@gmail.com I’m Vinayak, a B.Tech grad looking for a junior full-stack or Founder’s Associate &#x2F; Startup O",
-      "evidence": "Hacker News — Publié le 2026-12-06 ; collecté le 2026-12-20.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50786633"
-        }
-      ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique nouveaux-usages-developpeurs. 0 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique changements-plateformes. 0 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "nouveaux-usages-developpeurs",
+      "changements-plateformes",
       "Sans ChatGPT"
     ]
   }
