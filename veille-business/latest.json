@@ -1,10 +1,50 @@
 {
   "version": 2,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
+    {
+      "name": "Ask HN: So, where is all the improvement?",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "Ask HN: So, where is all the improvement? That&#x27;s true and won&#x27;t deny it. But the problem is that a whole industry and employment structure was built under the premise that you work or provide services for a company, companies sell subscriptions or licenses to other companies and&#x2F;or users. That&#x27;s why thousands or millions of companies creating and selling tooling for other companies were created, e",
+      "evidence": "Hacker News — Publié le 2026-12-21 ; collecté le 2026-12-24.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50997332"
+        }
+      ]
+    },
+    {
+      "name": "Not a great way for paying back what you learned from others",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "Not a great way for paying back what you learned from others Not really. This sort of stuff is eventually going to be coded&#x2F;baked into the harness&#x2F;development&#x2F;prompting suite. All best practices that a dev would typically be needed for will be out of the box included. The app&#x2F;code will automatically be deployed into &quot;Claude Cloud&quot; and all ops, devops, everything, etc. will be entirely ta",
+      "evidence": "Hacker News — Publié le 2026-12-21 ; collecté le 2026-12-24.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50991268"
+        }
+      ]
+    },
     {
       "name": "Lane C: Actions and dependency installation - pnpm cache, frozen lockfile, Gradle/Maven reuse",
       "verdict": "RECHERCHER",
@@ -24,54 +64,14 @@
           "url": "https://github.com/avuny/workout/issues/272"
         }
       ]
-    },
-    {
-      "name": "Calendar and Contacts Trashbin",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Calendar and Contacts Trashbin We already provide a trash bin for files, that allows users to restore deleted files. I'd like to see something similar for calendars and contacts. This also helps users who accidentally deleted events/contacts or an entire calendar/addressbook in their client. Todo - [x] Calendar and event trash bin - [ ] Calendar subscription trash bin - [ ] Address book and contact card trash bin cc ",
-      "evidence": "GitHub nextcloud/server — Publié le 2016-10-07 ; collecté le 2026-12-21.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "GitHub nextcloud/server",
-          "url": "https://github.com/nextcloud/server/issues/1662"
-        }
-      ]
-    },
-    {
-      "name": "It's already too late",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "It's already too late I think a lot of comments here are missing the point, or I&#x27;m missing the point they&#x27;re making. Either way. The problem that Geohot is presenting here is that central AI providers like Anthropic, Google and OpenAI are already telling you that they will not give you fully powerful models that can aid in biological, software security, and AI research. On the surface, it sounds innocuous, ",
-      "evidence": "Hacker News — Publié le 2026-12-20 ; collecté le 2026-12-20.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50979824"
-        }
-      ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique changements-plateformes. 0 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique avis-et-alternatives-logicielles. 0 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "changements-plateformes",
+      "avis-et-alternatives-logicielles",
       "Sans ChatGPT"
     ]
   }
