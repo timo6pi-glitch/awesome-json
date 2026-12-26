@@ -1,10 +1,50 @@
 {
   "version": 2,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
+    {
+      "name": "Tell HN: Merry Christmas",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "Tell HN: Merry Christmas Merry Christmas HN community! Three years have passed since I found myself in a difficult situation during the war with no means of supporting myself. At Christmas 2023, a miracle happened and I got a job at a startup thanks to HN. That was when I began to see the first rays of God. I started thinking more and more about God, life and death, when the war took away my ukrainian friend and gave",
+      "evidence": "Hacker News — Publié le 2026-12-25 ; collecté le 2026-12-25.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51051009"
+        }
+      ]
+    },
+    {
+      "name": "Open-source AI backers are organizing for a Washington fight",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "Open-source AI backers are organizing for a Washington fight &gt;Why should I be stopped from making deep fakes of my co workers? What about your daughter, she is 18 now right? you could&#x27;ve done it with Photoshop for over twenty years. you could&#x27;ve paid a thirdworlder on Fiverr a few bucks to do it, and they wouldn&#x27;t bat an eye at the request. 3D models could achieve near-lifelike fidelity for over a d",
+      "evidence": "Hacker News — Publié le 2026-12-25 ; collecté le 2026-12-25.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51047485"
+        }
+      ]
+    },
     {
       "name": "Ask HN: So, where is all the improvement?",
       "verdict": "RECHERCHER",
@@ -24,54 +64,14 @@
           "url": "https://news.ycombinator.com/item?id=50997332"
         }
       ]
-    },
-    {
-      "name": "Not a great way for paying back what you learned from others",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Not a great way for paying back what you learned from others Not really. This sort of stuff is eventually going to be coded&#x2F;baked into the harness&#x2F;development&#x2F;prompting suite. All best practices that a dev would typically be needed for will be out of the box included. The app&#x2F;code will automatically be deployed into &quot;Claude Cloud&quot; and all ops, devops, everything, etc. will be entirely ta",
-      "evidence": "Hacker News — Publié le 2026-12-21 ; collecté le 2026-12-24.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50991268"
-        }
-      ]
-    },
-    {
-      "name": "Lane C: Actions and dependency installation - pnpm cache, frozen lockfile, Gradle/Maven reuse",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Lane C: Actions and dependency installation - pnpm cache, frozen lockfile, Gradle/Maven reuse **Parent: #269. Lane C of the Engineering Efficiency Initiative.** **Objective:** stop paying for the same downloads, installs and builds on every run. **Problem, with evidence:** - **CI median 284s and P90 733.5s (n=50). The P90 is 2.6x the median, which is the shape of a run that sometimes re-installs everything.** - **The",
-      "evidence": "GitHub Issues — Publié le 2026-12-20 ; collecté le 2026-12-23.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "GitHub Issues",
-          "url": "https://github.com/avuny/workout/issues/272"
-        }
-      ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique communautes-chine-asie. 0 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique nouveaux-usages-developpeurs. 0 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "communautes-chine-asie",
+      "nouveaux-usages-developpeurs",
       "Sans ChatGPT"
     ]
   }
