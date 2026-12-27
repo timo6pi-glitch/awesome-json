@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
     {
-      "name": "Tell HN: Merry Christmas",
+      "name": "test(krypton): add convergence contract matrix for compute and creator workloads",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Tell HN: Merry Christmas Merry Christmas HN community! Three years have passed since I found myself in a difficult situation during the war with no means of supporting myself. At Christmas 2023, a miracle happened and I got a job at a startup thanks to HN. That was when I began to see the first rays of God. I started thinking more and more about God, life and death, when the war took away my ukrainian friend and gave",
-      "evidence": "Hacker News — Publié le 2026-12-25 ; collecté le 2026-12-25.",
+      "problem": "test(krypton): add convergence contract matrix for compute and creator workloads ## Parent product [Miniature #163 — Krypton Global Creator & Compute Network](https://github.com/BobIvans/miniature-infrence/issues/163) ## Canonical owners - Miniature: sole Task DAG, scheduler, user/policy/budget/STOP, EventStore and canonical usage ledger. - SUPER: hardware/runtime discovery, model serving, worker capabilities, isolat",
+      "evidence": "GitHub Issues — Publié le 2026-12-22 ; collecté le 2026-12-27.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -20,17 +20,17 @@
       "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
       "sources": [
         {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51051009"
+          "label": "GitHub Issues",
+          "url": "https://github.com/BobIvans/super/issues/4"
         }
       ]
     },
     {
-      "name": "Open-source AI backers are organizing for a Washington fight",
+      "name": "The State That DOGE'd Itself",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Open-source AI backers are organizing for a Washington fight &gt;Why should I be stopped from making deep fakes of my co workers? What about your daughter, she is 18 now right? you could&#x27;ve done it with Photoshop for over twenty years. you could&#x27;ve paid a thirdworlder on Fiverr a few bucks to do it, and they wouldn&#x27;t bat an eye at the request. 3D models could achieve near-lifelike fidelity for over a d",
-      "evidence": "Hacker News — Publié le 2026-12-25 ; collecté le 2026-12-25.",
+      "problem": "The State That DOGE'd Itself &gt; This is maybe the point. In voting to gut property taxes, Floridians made clear that they trust themselves to spend their money better than their local officials would. It&#x27;s nice to read, amid all the obvious slant an outlet like Atlantic applies here, a bit of good faith. This is the whole point. People don&#x27;t want their government, that they only barely trust based on expe",
+      "evidence": "Hacker News — Publié le 2026-12-26 ; collecté le 2026-12-27.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -41,16 +41,16 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51047485"
+          "url": "https://news.ycombinator.com/item?id=51068415"
         }
       ]
     },
     {
-      "name": "Ask HN: So, where is all the improvement?",
+      "name": "Tell HN: Everyone is building something and no one is using anything",
       "verdict": "RECHERCHER",
       "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "Ask HN: So, where is all the improvement? That&#x27;s true and won&#x27;t deny it. But the problem is that a whole industry and employment structure was built under the premise that you work or provide services for a company, companies sell subscriptions or licenses to other companies and&#x2F;or users. That&#x27;s why thousands or millions of companies creating and selling tooling for other companies were created, e",
-      "evidence": "Hacker News — Publié le 2026-12-21 ; collecté le 2026-12-24.",
+      "problem": "Tell HN: Everyone is building something and no one is using anything Oh are you talking about AI to code like with actual chatbots? Like you&#x27;re literally going just the web app and trying to do it there or something instead of using an agent? That definitely won&#x27;t work, unfortunately agent dev is also a lot more expensive than the chatbots and the specific model matters a lot. Claude can speak in riddles, A",
+      "evidence": "Hacker News — Publié le 2026-12-26 ; collecté le 2026-12-27.",
       "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
       "competition": "Concurrents et solution native à rechercher avant tout développement.",
       "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
@@ -61,17 +61,17 @@
       "sources": [
         {
           "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50997332"
+          "url": "https://news.ycombinator.com/item?id=51068202"
         }
       ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique nouveaux-usages-developpeurs. 0 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique github-et-demandes-fonctionnelles. 9 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "nouveaux-usages-developpeurs",
+      "github-et-demandes-fonctionnelles",
       "Sans ChatGPT"
     ]
   }
