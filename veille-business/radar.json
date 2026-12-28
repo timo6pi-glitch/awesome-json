@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:21:12.061Z",
+  "updatedAt": "2026-12-28T09:55:18.764Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "2b6c86f5e280145209",
+      "firstSeenAt": "2026-12-28T09:55:18.764Z",
+      "lastSeenAt": "2026-12-28T09:55:18.764Z",
+      "region": "Chine / Asie",
+      "language": "chinois",
+      "sourceFamily": "communautes-chine-asie",
+      "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
+      "url": "https://www.v2ex.com/t/1268264",
+      "sourceName": "V2EX",
+      "observedFact": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP） 平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还是按量调 API 划算，算上 Prompt Caching 经常懒得手算； 3. 换 OpenAI 兼容中转接口时，晚高峰首字延迟 TTFT 飙高，甚至担心遇到模型掉包； 4. 偶尔撞限额或者服务抽风，得去 X 翻 Tibo / Boris 的帖子看是不是官方故障或额度重置。 干脆自己撸了个免登录、全免费的在线工具站 **AI CLUB 比价网（https://aiclub.center）**，顺手把每日开源数据",
+      "evidenceType": "PAYMENT",
+      "freshness": "Publié le 2026-12-28 ; collecté le 2026-12-28.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "MEDIUM",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "b3eea7771e8eee54ef",
       "firstSeenAt": "2026-12-27T07:21:12.061Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "58f1159b6adb0e4ab6",
-      "firstSeenAt": "2026-12-17T15:51:55.737Z",
-      "lastSeenAt": "2026-12-17T15:51:55.737Z",
-      "region": "Monde",
-      "language": "anglais",
-      "sourceFamily": "github-et-demandes-fonctionnelles",
-      "title": "Now playing on Apple TV: artist, title, album and cover from stream metadata and Palazzo's now-playing JSON",
-      "url": "https://github.com/gaulatti/atlantide/issues/45",
-      "sourceName": "GitHub Issues",
-      "observedFact": "Now playing on Apple TV: artist, title, album and cover from stream metadata and Palazzo's now-playing JSON *Refined by the Leonardo tower on 2026-12-16 (flight c0ef3fb0, P01 haiku).* **Objective:** Implement #45-3 with its means in one flight: the parser (#45-1), the v1 JSON client and merge (#45-2), and the MPNowPlayingInfoCenter publisher (#45-3), wired through CelestiStore. ## Context - celesti/ChannelLibrary.swi",
-      "evidenceType": "PAYMENT",
-      "freshness": "Publié le 2026-12-16 ; collecté le 2026-12-17.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "MEDIUM",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-27T07:21:12.061Z",
-    "family": "github-et-demandes-fonctionnelles",
-    "region": "Monde",
-    "newSignals": 9,
+    "at": "2026-12-28T09:55:18.764Z",
+    "family": "communautes-chine-asie",
+    "region": "Chine / Asie",
+    "newSignals": 1,
     "collectionError": null
   }
 }
