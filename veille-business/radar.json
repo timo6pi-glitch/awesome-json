@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:29:11.060Z",
+  "updatedAt": "2026-12-30T17:44:24.543Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "c5c23a961100c141dc",
+      "firstSeenAt": "2026-12-30T17:44:24.543Z",
+      "lastSeenAt": "2026-12-30T17:44:24.543Z",
+      "region": "Chine / Asie",
+      "language": "chinois",
+      "sourceFamily": "communautes-chine-asie",
+      "title": "8 张 5090 部署 MAGI-2 的方案",
+      "url": "https://www.v2ex.com/t/1268863",
+      "sourceName": "V2EX",
+      "observedFact": "8 张 5090 部署 MAGI-2 的方案 昨天 MAGI-2 开源，482B 的参数量，原生 BF16 推荐的配置是 8 × 240GB 这也太大了。。 跑这种视觉模型，也得用推理引擎， 之前关注推理引擎基本都是 vLLM、SGLang，视频生成这边好像很少看到有人讨论 不过专业的事情交给专业的人来干，这里讲下专注于视觉模型的推理引擎 LightX2V 的方案 https://github.com/ModelTC/LightX2V 这个方案最低 8 张 5090（32GB）就能跑，博客： https://light-ai.top/LightX2V-BLOG/posts/MAGI-2-Inference-Optimization/ 原生 MAGI-2 的 482B 权重（BF16 光 DiT 就 965GB，加上 Qwen3.5-27B 文本编码器和 VAE 合计 1TB+），官方明确写了 80G 的 H100 和 141G ",
+      "evidenceType": "PLATFORM_CHANGE",
+      "freshness": "Publié le 2026-12-30 ; collecté le 2026-12-30.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "MEDIUM",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "1d9682c0fcb95fffd9",
       "firstSeenAt": "2026-12-30T09:29:11.060Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "MEDIUM",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "295e4b2c7cd34a98ce",
-      "firstSeenAt": "2026-12-17T15:51:55.737Z",
-      "lastSeenAt": "2026-12-17T15:51:55.737Z",
-      "region": "Monde",
-      "language": "anglais",
-      "sourceFamily": "github-et-demandes-fonctionnelles",
-      "title": "Coordinate ConstructorBots — The Construction Foundry visitor journey",
-      "url": "https://github.com/TrentBest/StoryBuilder/issues/47",
-      "sourceName": "GitHub Issues",
-      "observedFact": "Coordinate ConstructorBots — The Construction Foundry visitor journey ## Coordination request — ConstructorBots / The Construction Foundry **Owning repository:** https://github.com/TrentBest/ConstructorBots **Technical authority:** ConstructorBots (Simulation, Experience, Browser) **Narrative authority:** StoryBuilder **Experience direction:** an industrial frontier / construction foundry where the visitor understand",
-      "evidenceType": "PAIN",
-      "freshness": "Publié le 2026-12-12 ; collecté le 2026-12-17.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,7 +3631,7 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-30T09:29:11.060Z",
+    "at": "2026-12-30T17:44:24.543Z",
     "family": "communautes-chine-asie",
     "region": "Chine / Asie",
     "newSignals": 1,
