@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T03:45:09.666Z",
+  "updatedAt": "2026-12-30T09:29:11.060Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "1d9682c0fcb95fffd9",
+      "firstSeenAt": "2026-12-30T09:29:11.060Z",
+      "lastSeenAt": "2026-12-30T09:29:11.060Z",
+      "region": "Chine / Asie",
+      "language": "chinois",
+      "sourceFamily": "communautes-chine-asie",
+      "title": "codex 充值问题请教各位",
+      "url": "https://www.v2ex.com/t/1268812",
+      "sourceName": "V2EX",
+      "observedFact": "codex 充值问题请教各位 之前（买的）一直用的土区 appleid 被封了，现在还有个新西兰地区的 appleid，好像也可以改地址？ 现在没有尝试改地址，而是在 appstore 里切换到新西兰的 appleid，然后在 iphone 中打开 codex，升级订阅。 问题来了：双击右键后，弹出页面： Payment Method Required. 然后让填写 Credit/Debit Card NUmber Expires CVV 这里怎么填？如果填写大陆的信用卡，是不是大概率有问题？ 还是再去闲鱼上买个外区的 appleid?请教各位如何处理。",
+      "evidenceType": "PLATFORM_CHANGE",
+      "freshness": "Publié le 2026-12-30 ; collecté le 2026-12-30.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "MEDIUM",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "258e0f58a8bf3746a7",
       "firstSeenAt": "2026-12-29T03:45:09.666Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "f209c7e93f9637c60d",
-      "firstSeenAt": "2026-12-17T15:51:55.737Z",
-      "lastSeenAt": "2026-12-17T15:51:55.737Z",
-      "region": "Monde",
-      "language": "anglais",
-      "sourceFamily": "github-et-demandes-fonctionnelles",
-      "title": "Make optional UI placements portable across clients while preserving native workflows",
-      "url": "https://github.com/nwverse/persona/issues/28869",
-      "sourceName": "GitHub Issues",
-      "observedFact": "Make optional UI placements portable across clients while preserving native workflows ## Overview Persona's UI modules and action entry points (composer sources, chat header actions, overflow menus, message/selection bars, sidebar navigation, file toolbars, etc.) have evolved ad hoc across Web, Desktop, iOS, Android, HarmonyOS, and native macOS. At the same time, introducing new UI controls risks surprising existing ",
-      "evidenceType": "PAIN",
-      "freshness": "Publié le 2026-12-10 ; collecté le 2026-12-17.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-29T03:45:09.666Z",
-    "family": "changements-plateformes",
-    "region": "Monde",
-    "newSignals": 5,
+    "at": "2026-12-30T09:29:11.060Z",
+    "family": "communautes-chine-asie",
+    "region": "Chine / Asie",
+    "newSignals": 1,
     "collectionError": null
   }
 }
