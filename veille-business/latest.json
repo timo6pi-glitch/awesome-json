@@ -1,10 +1,30 @@
 {
   "version": 2,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "decision": "RECHERCHER",
   "headline": "Signaux logiciels à examiner",
   "summary": "Rapport automatique indépendant de ChatGPT. Les éléments sont des signaux publics à vérifier, pas des business validés.",
   "candidates": [
+    {
+      "name": "Set which models do hard, medium and easy work, and start agents by the kind of work",
+      "verdict": "RECHERCHER",
+      "buyer": "Acheteur à identifier précisément après revue humaine.",
+      "problem": "Set which models do hard, medium and easy work, and start agents by the kind of work **What happens.** Every start names a model and an effort, or takes what the service itself has set. Someone who wants the strongest model for hard work, a good one for everyday work and a fast one for small jobs has to remember that at each start, and so does every agent that starts other agents. In practice everything runs on one m",
+      "evidence": "GitHub Issues — Publié le 2026-12-27 ; collecté le 2026-12-31.",
+      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
+      "competition": "Concurrents et solution native à rechercher avant tout développement.",
+      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
+      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
+      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
+      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
+      "sources": [
+        {
+          "label": "GitHub Issues",
+          "url": "https://github.com/hebbianai/dure/issues/4606"
+        }
+      ]
+    },
     {
       "name": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
       "verdict": "RECHERCHER",
@@ -44,34 +64,14 @@
           "url": "https://github.com/BobIvans/super/issues/4"
         }
       ]
-    },
-    {
-      "name": "The State That DOGE'd Itself",
-      "verdict": "RECHERCHER",
-      "buyer": "Acheteur à identifier précisément après revue humaine.",
-      "problem": "The State That DOGE'd Itself &gt; This is maybe the point. In voting to gut property taxes, Floridians made clear that they trust themselves to spend their money better than their local officials would. It&#x27;s nice to read, amid all the obvious slant an outlet like Atlantic applies here, a bit of good faith. This is the whole point. People don&#x27;t want their government, that they only barely trust based on expe",
-      "evidence": "Hacker News — Publié le 2026-12-26 ; collecté le 2026-12-27.",
-      "payment": "Paiement ou dépense mentionné dans la source ; montant et représentativité à vérifier.",
-      "competition": "Concurrents et solution native à rechercher avant tout développement.",
-      "improvement": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "counterproof": "Signal isolé ou automatisé : fréquence, budget et représentativité restent inconnus.",
-      "channel": "Canal écrit à identifier après confirmation de l’acheteur ; aucun trafic garanti.",
-      "feasibility": "Un prototype ne doit être lancé qu’après revue manuelle et test de paiement.",
-      "test": "Lire la source, identifier cinq acheteurs comparables et vérifier le problème avant de coder.",
-      "sources": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51068415"
-        }
-      ]
     }
   ],
   "excluded": [],
   "coverage": {
-    "text": "Collecte automatique communautes-chine-asie. 1 nouveau(x) signal(aux) lors du dernier passage.",
+    "text": "Collecte automatique github-et-demandes-fonctionnelles. 7 nouveau(x) signal(aux) lors du dernier passage.",
     "tags": [
       "Web public gratuit",
-      "communautes-chine-asie",
+      "github-et-demandes-fonctionnelles",
       "Sans ChatGPT"
     ]
   }
