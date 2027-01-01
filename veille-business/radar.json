@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:55:19.314Z",
+  "updatedAt": "2027-01-01T02:49:29.646Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,24 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "2666476ee142b5eb8b",
+      "firstSeenAt": "2027-01-01T02:49:29.646Z",
+      "lastSeenAt": "2027-01-01T02:49:29.646Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "nouveaux-usages-developpeurs",
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+      "sourceName": "DEV Community",
+      "observedFact": "Yes, December Has 32 Days. No, JavaScript Isn't Broken The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2026-12-27 ; collecté le 2027-01-01.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "97197dccb12f784250",
       "firstSeenAt": "2026-12-31T21:55:19.314Z",
@@ -3593,24 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "e18190009836c7fc35",
-      "firstSeenAt": "2026-12-18T13:59:19.568Z",
-      "lastSeenAt": "2026-12-18T13:59:19.568Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "travail-manuel-recurrent",
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50725651",
-      "sourceName": "Hacker News",
-      "observedFact": "Ask HN: Who wants to be hired? (December 2026) Location: Bangalore, India — available to work across time zones Remote: Yes Willing to relocate: Prefer remote Technologies: TypeScript, JavaScript, Python, React, Next.js, React Native, Node.js, NestJS, FastAPI, PostgreSQL, Firestore, Redis, GCP, AWS, Docker, CI&#x2F;CD, Jest, Cypress. AI: LLM APIs, RAG, embeddings, vector databases, AI agents, tool calling, MCP, LangC",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-12-02 ; collecté le 2026-12-18.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-31T21:55:19.314Z",
-    "family": "travail-manuel-recurrent",
-    "region": "États-Unis / monde",
-    "newSignals": 12,
+    "at": "2027-01-01T02:49:29.646Z",
+    "family": "nouveaux-usages-developpeurs",
+    "region": "Monde",
+    "newSignals": 1,
     "collectionError": null
   }
 }
