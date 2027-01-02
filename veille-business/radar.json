@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T02:49:29.646Z",
+  "updatedAt": "2027-01-02T07:52:40.923Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,42 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "c8ffadc984f22ba359",
+      "firstSeenAt": "2027-01-02T07:52:40.923Z",
+      "lastSeenAt": "2027-01-02T07:52:40.923Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "github-et-demandes-fonctionnelles",
+      "title": "[Epic] LST: Is it finished?",
+      "url": "https://github.com/Nexgile-Technologies-Pvt-Ltd/Nexgile_OpenCode/issues/2305",
+      "sourceName": "GitHub Issues",
+      "observedFact": "[Epic] LST: Is it finished? > Epic of the plan #2293. Its tasks are the sub-issues below. **dev177** looks after the epic: answers questions about it, and does the last check. | Looks after it | Priority | Begins in wave | Tasks | Points | |---|---|---|---|---| | **dev177** | P1 | 0 | 6 | 27 | ## Goal Somebody who did not build it tries everything, as a person would: the long walks, many at once, things that break, p",
+      "evidenceType": "MANUAL_WORK",
+      "freshness": "Publié le 2026-12-30 ; collecté le 2027-01-02.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
+    {
+      "id": "22079e77c00f76e46a",
+      "firstSeenAt": "2027-01-02T07:52:40.923Z",
+      "lastSeenAt": "2027-01-02T07:52:40.923Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "github-et-demandes-fonctionnelles",
+      "title": "Qualify Finbuckle 11 for Wallow tenant isolation using FullStackHero as the architectural reference",
+      "url": "https://github.com/bc-solutions-coder/wallow/issues/441",
+      "sourceName": "GitHub Issues",
+      "observedFact": "Qualify Finbuckle 11 for Wallow tenant isolation using FullStackHero as the architectural reference **Option C · 5 phases · 22 steps · 91 tasks · 56 complete · 35 remaining · Phase 4 in progress** **Next · 4.3.2 · Secure object lifecycle.** [Latest evidence](#issuecomment-8302039202) | Phase | Steps | Done | Deliverable and owner | | --- | --- | ---: | --- | | 1 · Discovery | 1.1–1.3 | 10/10 | Policies, dependency pr",
+      "evidenceType": "PLATFORM_CHANGE",
+      "freshness": "Publié le 2026-12-30 ; collecté le 2027-01-02.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "MEDIUM",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "2666476ee142b5eb8b",
       "firstSeenAt": "2027-01-01T02:49:29.646Z",
@@ -3575,42 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "d2e18e80d4c0713c55",
-      "firstSeenAt": "2026-12-18T13:59:19.568Z",
-      "lastSeenAt": "2026-12-18T13:59:19.568Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "travail-manuel-recurrent",
-      "title": "AurionMail: E2EE suite (CryptPad/Stalwart) with single-password UX",
-      "url": "https://news.ycombinator.com/item?id=50736577",
-      "sourceName": "Hacker News",
-      "observedFact": "AurionMail: E2EE suite (CryptPad/Stalwart) with single-password UX Hey everyone! I’ve always faced a dilemma when setting up secure tools for non-technical friends: they love the usability of Proton, but I want 100% open-source, self-hosted control and open standards. The main issue is that combining E2E encrypted docs (like CryptPad) and E2E encrypted mail usually meant managing isolated tools, browser extensions (l",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-12-02 ; collecté le 2026-12-18.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
-    },
-    {
-      "id": "5163a84ac3eba6d26c",
-      "firstSeenAt": "2026-12-18T13:59:19.568Z",
-      "lastSeenAt": "2026-12-18T13:59:19.568Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "travail-manuel-recurrent",
-      "title": "C++ needs to catch up",
-      "url": "https://news.ycombinator.com/item?id=50731225",
-      "sourceName": "Hacker News",
-      "observedFact": "C++ needs to catch up That&#x27;s an interesting paper, thanks! I&#x27;m not sure I agree that it&#x27;s really expensive, though. The paper shows that using normal GC without any tuning has overheads according to their methodology of about 5% to 10%. The much higher numbers come from the pauseless collectors, which in JDK 17 were new, immature and indeed inefficient (hence off by default). I&#x27;d expect substantia",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-12-02 ; collecté le 2026-12-18.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,10 +3631,10 @@
     }
   ],
   "lastRun": {
-    "at": "2027-01-01T02:49:29.646Z",
-    "family": "nouveaux-usages-developpeurs",
+    "at": "2027-01-02T07:52:40.923Z",
+    "family": "github-et-demandes-fonctionnelles",
     "region": "Monde",
-    "newSignals": 1,
+    "newSignals": 2,
     "collectionError": null
   }
 }
