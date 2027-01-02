@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T07:52:40.923Z",
+  "updatedAt": "2027-01-02T15:27:06.776Z",
   "sourceFamilies": [
     "github-et-demandes-fonctionnelles",
     "communautes-us",
@@ -12,6 +12,42 @@
     "avis-et-alternatives-logicielles"
   ],
   "signals": [
+    {
+      "id": "a17476097584f614e6",
+      "firstSeenAt": "2027-01-02T15:27:06.776Z",
+      "lastSeenAt": "2027-01-02T15:27:06.776Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "github-et-demandes-fonctionnelles",
+      "title": "refactor(architecture): improve maintainability, reuse and function documentation",
+      "url": "https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/349",
+      "sourceName": "GitHub Issues",
+      "observedFact": "refactor(architecture): improve maintainability, reuse and function documentation **R** · Task · P0 · 4,786 hours planned · 634 open (3,702 hours) · 193 closed (1,084 hours) Review owner @BrenoFariasdaSilva · Branch and PR pending **Estimate basis.** Count each of the 827 descendants once, including tracker effort. #1170 is included. Other work accounts for 3,321 hours planned · 388 open (2,364 hours) · 165 closed (9",
+      "evidenceType": "PLATFORM_CHANGE",
+      "freshness": "Publié le 2026-12-30 ; collecté le 2027-01-02.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "MEDIUM",
+      "status": "UNREVIEWED"
+    },
+    {
+      "id": "f484bb84cc74a684c1",
+      "firstSeenAt": "2027-01-02T15:27:06.776Z",
+      "lastSeenAt": "2027-01-02T15:27:06.776Z",
+      "region": "Monde",
+      "language": "anglais",
+      "sourceFamily": "github-et-demandes-fonctionnelles",
+      "title": "feat(webui): the Install button in another computer's Provider settings installs the adapter there",
+      "url": "https://github.com/kollaborai/kollab/issues/3994",
+      "sourceName": "GitHub Issues",
+      "observedFact": "feat(webui): the Install button in another computer's Provider settings installs the adapter there ### Summary Settings of an agent on another computer can show that the Codex or Claude Code adapter is missing there. The Install button next to it fails: the other computer answers `403 Open this setting on the target device to continue`. The button should install the adapter on that computer. ### What exists on main -",
+      "evidenceType": "PAIN",
+      "freshness": "Publié le 2027-01-02 ; collecté le 2027-01-02.",
+      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
+      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
+      "confidence": "LOW",
+      "status": "UNREVIEWED"
+    },
     {
       "id": "c8ffadc984f22ba359",
       "firstSeenAt": "2027-01-02T07:52:40.923Z",
@@ -3575,42 +3611,6 @@
       "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
       "confidence": "LOW",
       "status": "UNREVIEWED"
-    },
-    {
-      "id": "35d53d97069277ed37",
-      "firstSeenAt": "2026-12-18T13:59:19.568Z",
-      "lastSeenAt": "2026-12-18T13:59:19.568Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "travail-manuel-recurrent",
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50739983",
-      "sourceName": "Hacker News",
-      "observedFact": "Ask HN: Who wants to be hired? (December 2026) Location: Noida, India (UTC+5:30) Remote: Yes, with flexible overlap for EU or US hours Willing to relocate: No Technologies: Python, LangGraph, FastAPI, PyTorch, MCP, Neo4j, PostgreSQL, Redis Résumé&#x2F;CV: https:&#x2F;&#x2F;github.com&#x2F;Ajeetkrup (projects and write-ups) Email: ajeetkrup429@gmail.com I’m looking for applied AI engineering work, especially building ",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-12-03 ; collecté le 2026-12-18.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
-    },
-    {
-      "id": "acb42731c1dcdd9dd4",
-      "firstSeenAt": "2026-12-18T13:59:19.568Z",
-      "lastSeenAt": "2026-12-18T13:59:19.568Z",
-      "region": "États-Unis / monde",
-      "language": "anglais",
-      "sourceFamily": "travail-manuel-recurrent",
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50738757",
-      "sourceName": "Hacker News",
-      "observedFact": "Ask HN: Who wants to be hired? (December 2026) Location: Portland, Oregon, USA (PST) Remote: Yes Willing to relocate: No Technologies: Salesforce Commerce Cloud (SFCC), SFRA, Composable Commerce, Vercel, Playwright, TypeScript, Selenium, Python, SQL, REST APIs, Postman, JMeter, Jenkins, AWS, CI&#x2F;CD, Jira, Confluence, AI-driven testing, ERP, OMS, Radial, Adyen, Klarna, Forter, Narvar, Vertex, Global-e. Résumé&#x2F",
-      "evidenceType": "MANUAL_WORK",
-      "freshness": "Publié le 2026-12-03 ; collecté le 2026-12-18.",
-      "buyerHypothesis": "Acheteur à identifier précisément après revue humaine.",
-      "softwareHypothesis": "Possibilité de produit logiciel à qualifier ; aucune opportunité validée à ce stade.",
-      "confidence": "LOW",
-      "status": "UNREVIEWED"
     }
   ],
   "rejected": [
@@ -3631,7 +3631,7 @@
     }
   ],
   "lastRun": {
-    "at": "2027-01-02T07:52:40.923Z",
+    "at": "2027-01-02T15:27:06.776Z",
     "family": "github-et-demandes-fonctionnelles",
     "region": "Monde",
     "newSignals": 2,
